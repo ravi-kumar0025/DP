@@ -1,0 +1,1 @@
+{"name":"Local: ways_to_reach_nth_stair","url":"c:\\Users\\ravik\\Desktop\\DP\\ways_to_reach_nth_stair.cpp","tests":[{"id":1765512515671,"input":"10","output":"89"},{"id":1765512564431,"input":"44","output":"1134903170"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\ravik\\Desktop\\DP\\ways_to_reach_nth_stair.cpp","group":"local","local":true}
